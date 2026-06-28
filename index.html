@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die 7 KI-Wachstums-Helfer — The Escape Theory</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;900&family=Playfair+Display:ital,wght@0,600;1,500&display=swap');
+:root{--navy:#080e1c;--navy2:#0d1c32;--camel:#cdb08f;--blue:#b3dde9;--ink:#0d1c32;--paper:#f5f1ea;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Jost',sans-serif;background:var(--navy);color:#fff;line-height:1.6;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+.wrap{max-width:880px;margin:0 auto;padding:0 28px;}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--camel);}
+h1{font-size:64px;font-weight:900;line-height:.98;letter-spacing:-.03em;text-transform:uppercase;margin:18px 0;}
+h1 .ca{color:var(--camel);}
+h2{font-size:40px;font-weight:900;line-height:1;letter-spacing:-.03em;text-transform:uppercase;}
+h2 .ca{color:var(--camel);}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;}
+p{font-size:18px;color:rgba(255,255,255,.74);margin-bottom:14px;}
+strong{color:#fff;font-weight:600;}
+.camel{color:var(--camel);}
+
+/* HERO */
+.hero{padding:90px 0 70px;border-bottom:1px solid rgba(255,255,255,.08);}
+.hero .sub{font-size:22px;color:rgba(255,255,255,.6);max-width:620px;margin-top:6px;}
+.hero .brandline{margin-top:34px;display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.4);}
+.hero .dot{width:8px;height:8px;border-radius:50%;background:var(--camel);}
+
+/* INTRO */
+.intro{padding:56px 0;border-bottom:1px solid rgba(255,255,255,.08);}
+.intro .lead{font-size:24px;color:#fff;font-weight:500;line-height:1.45;}
+.pillbox{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px;}
+.pill{border:1px solid rgba(205,176,143,.35);color:var(--camel);font-size:14px;font-weight:600;letter-spacing:.04em;padding:8px 16px;border-radius:999px;}
+
+/* HELPER */
+.helper{padding:54px 0;border-bottom:1px solid rgba(255,255,255,.08);}
+.helper .num{font-size:90px;font-weight:900;color:var(--camel);line-height:.8;letter-spacing:-.04em;}
+.helper .kicker{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:rgba(179,221,233,.8);margin:18px 0 6px;}
+.helper h2{margin-bottom:18px;}
+.block-label{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--camel);margin:26px 0 10px;display:flex;align-items:center;gap:10px;}
+.block-label::before{content:"";width:22px;height:2px;background:var(--camel);}
+ul{list-style:none;margin:6px 0 6px;}
+li{position:relative;padding-left:26px;margin-bottom:9px;font-size:18px;color:rgba(255,255,255,.78);}
+li::before{content:"→";position:absolute;left:0;color:var(--camel);font-weight:700;}
+.prompt{background:#060a14;border:1px solid rgba(205,176,143,.25);border-left:4px solid var(--camel);border-radius:8px;padding:20px 22px;margin-top:10px;font-family:'Jost',sans-serif;font-size:15.5px;color:rgba(255,255,255,.86);line-height:1.55;white-space:pre-wrap;}
+.prompt .ph{color:var(--blue);font-style:italic;}
+.twist{background:rgba(205,176,143,.08);border-radius:8px;padding:18px 22px;margin-top:22px;}
+.twist .t-label{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--camel);margin-bottom:6px;}
+.twist p{font-size:17px;color:rgba(255,255,255,.82);margin:0;}
+
+/* CTA */
+.cta{padding:72px 0;text-align:center;}
+.cta .kw{font-size:200px;font-weight:900;color:var(--camel);line-height:.85;letter-spacing:-.04em;}
+.cta h2{margin:8px 0 16px;}
+.cta p{font-size:20px;max-width:560px;margin:0 auto 26px;}
+.cta .btn{display:inline-flex;align-items:center;gap:14px;background:var(--camel);color:var(--navy);font-weight:900;font-size:18px;letter-spacing:.08em;text-transform:uppercase;padding:20px 38px;border-radius:6px;text-decoration:none;}
+
+/* FOOTER */
+footer{padding:40px 0 70px;text-align:center;color:rgba(255,255,255,.35);font-size:14px;letter-spacing:.06em;}
+
+@media(max-width:640px){h1{font-size:42px;}h2{font-size:30px;}.cta .kw{font-size:120px;}.hero .sub{font-size:18px;}}
+@media print{@page{margin:0;}.helper,.intro,.cta{break-inside:avoid;}}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">The Escape Theory · KI fürs Business</div>
+  <h1>Die 7 KI-<br>Wachstums-<span class="ca">Helfer</span></h1>
+  <p class="sub">Wie du mit KI von <span class="serif">unsichtbar</span> zu unübersehbar wirst — die Workflows, mit denen wir bei The Escape Theory Reichweite skalieren.</p>
+  <div class="brandline"><span class="dot"></span><span>In 100 Schritten zu 100K</span></div>
+</div></header>
+
+<section class="intro"><div class="wrap">
+  <p class="lead">2026 zählt nicht mehr, wer der <strong>Beste</strong> ist. Es zählt, wer am besten <strong>sichtbar</strong> ist.</p>
+  <p style="margin-top:16px;">Du bist gut in dem, was du tust — aber Expertise allein verkauft nichts mehr. Menschen kaufen von Menschen, denen sie vertrauen. Und Vertrauen entsteht durch Sichtbarkeit, konstant, Woche für Woche.</p>
+  <p>Genau das war früher der Engpass: Sichtbarkeit kostete Zeit, ein Team und tausend Stunden in Canva. Heute übernimmt KI das Wiederholbare. Was früher nur die Großen konnten, kann jetzt jeder — wenn er die richtigen Workflows hat.</p>
+  <p>Hier sind 7. Jeder ist ein kleiner KI-Mitarbeiter für dein Marketing. Bau sie dir nach — am besten mit <strong>Claude</strong> (für Text klingt es am menschlichsten), funktioniert aber mit jedem großen KI-Modell.</p>
+  <div class="pillbox">
+    <span class="pill">Profil &amp; Positionierung</span>
+    <span class="pill">Reichweite</span>
+    <span class="pill">Content-Produktion</span>
+    <span class="pill">Hooks &amp; Formate</span>
+  </div>
+</div></section>
+
+<section class="helper"><div class="wrap">
+  <div class="num">01</div>
+  <div class="kicker">Gefunden werden</div>
+  <h2>Mach dein Profil zur <span class="ca">Suchmaschine</span></h2>
+  <p>Instagram-Profile tauchen inzwischen in der Google-Suche auf. Jemand googelt „Business Coach für Coaches" — und landet auf deinem Profil, nicht auf deiner Webseite. 99 % verschenken das, weil im Namensfeld nur „Max Mustermann" steht. Nach dem sucht niemand.</p>
+  <div class="block-label">So baust du ihn</div>
+  <ul>
+    <li>Business- oder Creator-Account (sonst findet Google dich nicht).</li>
+    <li>Namensfeld (die 56 Zeichen unter dem Profilbild) = dein wichtigstes Keyword-Feld: „<strong>Was du löst | Für wen | Dein Name</strong>".</li>
+    <li>Bio in 3 Zeilen: <strong>Zeile 1</strong> konkretes Problem für konkrete Zielgruppe · <strong>Zeile 2</strong> Beweis (echte Zahl) · <strong>Zeile 3</strong> Call-to-Action mit Link.</li>
+  </ul>
+  <div class="block-label">Dein Claude-Prompt</div>
+  <div class="prompt">Du bist Positionierungs-Experte für Instagram-Profile mit Fokus auf glasklare Nutzenkommunikation, messbaren Beweis und conversionstarke CTAs.
+Entwickle 3 Varianten für Namensfeld (max. 56 Zeichen) + 3-Zeilen-Bio nach diesem Aufbau:
+Zeile 1: konkretes Problem für konkrete Zielgruppe
+Zeile 2: Beweis mit echter Zahl
+Zeile 3: CTA mit Link
+Meine Infos: <span class="ph">[Was du tust, für wen, dein stärkster Beweis]</span></div>
+  <div class="twist">
+    <div class="t-label">TET-Twist</div>
+    <p>Bevor du das Namensfeld füllst, brauchst du Klarheit über dein <em>Wer-Was-Wie</em>. Kommt im Circle über das Feuer-Prinzip — eine schwammige Positionierung macht auch der beste Prompt nicht scharf.</p>
+  </div>
+</div></section>
+
+<section class="helper"><div class="wrap">
+  <div class="num">02</div>
+  <div class="kicker">Nie wieder raten</div>
+  <h2>Das <span class="ca">Viral-Radar</span></h2>
+  <p>Niemand erfindet das Rad neu. Der Unterschied zwischen Kopieren und intelligent inspirieren lassen ist riesig — und entscheidet, ob du monatelang testest oder in 10 Minuten weißt, was in deiner Nische nachweislich zieht.</p>
+  <div class="block-label">So baust du ihn</div>
+  <ul>
+    <li>Sammle deine 10 stärksten „Konkurrenten" / Vorbilder in der Nische.</li>
+    <li>Filtere ihre Beiträge nach den mit <strong>überdurchschnittlich vielen Aufrufen</strong> (10× ihrer Norm).</li>
+    <li>Erkenne das Muster: Welche Formate, welche Länge, welche Emotion, welcher Hook-Stil zieht?</li>
+    <li>Adaptieren statt kopieren: <strong>Thema</strong> wechseln, <strong>Niveau</strong> ändern, <strong>Format</strong> tauschen, <strong>Emotion</strong> umkehren — und deine Story reinbringen.</li>
+  </ul>
+  <div class="twist">
+    <div class="t-label">TET-Twist</div>
+    <p>Wir machen genau das jeden Montag als Marktanalyse-Routine und leiten daraus die Wochen-Themen ab. Du musst es nicht von Hand tun — aber einmal verstanden, knackst du den Code deiner Nische selbst.</p>
+  </div>
+</div></section>
+
+<section class="helper"><div class="wrap">
+  <div class="num">03</div>
+  <div class="kicker">Zur Go-to-Person werden</div>
+  <h2>Die <span class="ca">News-Autorität</span></h2>
+  <p>Menschen stehen auf Neuigkeiten — das steckt in unserer DNA. In deiner Nische gibt es jede Woche Entwicklungen, für die sich deine Zielgruppe brennend interessiert, aber die wenigsten kriegen sie mit. Wer filtert und einordnet, wird zur Autorität.</p>
+  <div class="block-label">Dein Claude-Prompt</div>
+  <div class="prompt">Recherchiere die wichtigsten Entwicklungen der letzten 7 Tage in <span class="ph">[deine Branche]</span>.
+Gib mir die 4 relevantesten für <span class="ph">[deine Zielgruppe]</span> — je mit: Was ist passiert (2 Sätze), warum es für sie zählt (1 Satz), und einem konkreten nächsten Schritt.
+Keine Hype-Meldungen, nur was wirklich umsetzbar ist.</div>
+  <div class="block-label">5 News-Formate, die immer ziehen</div>
+  <ul>
+    <li>„Was das für dich bedeutet" — News übersetzt für deine Zielgruppe.</li>
+    <li>„3 Wege, das zu nutzen" — direkt umsetzbar.</li>
+    <li>„Meine unpopuläre Meinung dazu" — klare Haltung.</li>
+    <li>„Ich hab's getestet" — Live-Experiment mit Ergebnis.</li>
+    <li>„Die versteckte Gefahr" — warne vor dem, was andere übersehen.</li>
+  </ul>
+  <p style="margin-top:14px;font-size:16px;color:rgba(255,255,255,.55);">Reality-Check: News einfach nur wiedergeben floppt. Erst die Einordnung („das spart dir 3 Stunden pro Woche, so nutzt du es") macht den Post stark.</p>
+  <div class="twist">
+    <div class="t-label">TET-Twist</div>
+    <p>Unser KI-News-Format ist genau dieser Hack — als fertiges, wöchentliches Karussell. Du siehst live, wie er aussieht, wenn er sitzt.</p>
+  </div>
+</div></section>
+
+<section class="helper"><div class="wrap">
+  <div class="num">04</div>
+  <div class="kicker">Nie wieder Ideenmangel</div>
+  <h2>Die <span class="ca">Content-Explosion</span></h2>
+  <p>„Mir gehen die Ideen aus" heißt eigentlich: falsch gedacht. Eine Idee ist nicht ein Post — eine Idee sind 30 Posts. Und du musst nicht raten, was deine Zielgruppe will: Sie tippt es täglich in Google.</p>
+  <div class="block-label">So baust du ihn</div>
+  <ul>
+    <li>Sammle echte Fragen deiner Zielgruppe (Google-Vorschläge, AnswerThePublic, Reddit, Kommentare).</li>
+    <li>Wirf die Top 20 in Claude und lass dir 30 Content-Ideen als Tabelle bauen.</li>
+    <li>Aus einem starken Post werden 10: jeder Unterpunkt einzeln, Karussell, Story, persönliche Version, Kontroverse, Fallbeispiel …</li>
+  </ul>
+  <div class="block-label">Dein Claude-Prompt</div>
+  <div class="prompt">Hier sind echte Fragen meiner Zielgruppe zu <span class="ph">[Thema]</span>:
+<span class="ph">[Liste der Top 20 Fragen]</span>
+Erstelle eine Tabelle mit 30 Content-Ideen:
+Spalte 1 Headline · Spalte 2 Format (Reel/Karussell/Story) · Spalte 3 Hook für die ersten 3 Sekunden · Spalte 4 Hauptaussage in einem Satz · Spalte 5 Call-to-Action.
+Variiere Formate und Emotionen. Konkret und umsetzbar.</div>
+  <div class="twist">
+    <div class="t-label">TET-Twist</div>
+    <p>Deine besten Posts kannst du nach 60 Tagen erneut posten — 90 % deiner Follower haben sie nie gesehen, und neue kennen sie nicht. Recycling ist kein Betrug, es ist Reichweite.</p>
+  </div>
+</div></section>
+
+<section class="helper"><div class="wrap">
+  <div class="num">05</div>
+  <div class="kicker">0 oder Millionen Views</div>
+  <h2>Die <span class="ca">3-Sekunden-Hook</span></h2>
+  <p>Der erste Satz entscheidet. Nach 3 Sekunden sind 70 % weg, wenn du sie nicht packst. Instagram zeigt dir die „Übersprungen"-Rate — bei jedem viralen Video ist sie niedrig. Der Grund ist immer derselbe: die Hook.</p>
+  <div class="block-label">Die 7 Hook-Kategorien, die immer funktionieren</div>
+  <ul>
+    <li><strong>Story:</strong> „Letzte Woche ist mir etwas passiert, das alles verändert hat…"</li>
+    <li><strong>Mythos/Wahrheit:</strong> „Die größte Lüge über [Thema], die dir alle erzählen…"</li>
+    <li><strong>Fehler/Negativ:</strong> „Hör sofort auf mit [Sache], wenn du [Ziel] willst."</li>
+    <li><strong>Transformation:</strong> „Von 0 auf [Ergebnis] in [Zeit] — so ging's."</li>
+    <li><strong>Strategie:</strong> „Der eine Hebel, der meine Reichweite explodieren ließ."</li>
+    <li><strong>Positionierung:</strong> „Anfänger machen X, Profis machen Y."</li>
+    <li><strong>Frage/Neugier:</strong> „Weißt du, warum 90 % deiner Posts floppen?"</li>
+  </ul>
+  <div class="block-label">Dein Claude-Prompt</div>
+  <div class="prompt">Du bist ein viraler Hook-Creator. Verwandle EINE Content-Idee in 7 plattformreife Hooks — je einen pro Kategorie: Story, Mythos/Wahrheit, Fehler/Negativ, Transformation, Strategie, Positionierung, Frage/Neugier.
+Jede Hook stoppt den Daumen in unter 3 Sekunden und macht neugierig auf mehr.
+Content-Idee: <span class="ph">[deine Idee]</span></div>
+</div></section>
+
+<section class="helper"><div class="wrap">
+  <div class="num">06</div>
+  <div class="kicker">Das unterschätzte Format</div>
+  <h2>Karussells sind <span class="ca">zurück</span></h2>
+  <p>Karussells galten als tot. Falsch: Instagram pusht sie 2026 wieder massiv — die Plattform war mit Reels übersättigt. Aber die meisten Creator posten weiter nur Reels. Angebot und Nachfrage stehen zu deinen Gunsten. Und Karussells erreichen vor allem deine bestehenden Follower wieder.</p>
+  <div class="block-label">Was funktioniert</div>
+  <ul>
+    <li>Slide 1 muss ziehen (Hook), Slide 2 muss halten, der Rest muss liefern.</li>
+    <li>Starke Formate: Hook-Slide (nur 2 Slides), Curated Collection (1 Learning pro Slide), Foto-Dump + Text, Vorher/Nachher als durchlaufendes Bild.</li>
+    <li>Immer Musik hinzufügen — pusht laut Instagram die Reichweite bei Karussells.</li>
+  </ul>
+  <div class="block-label">Dein Claude-Prompt</div>
+  <div class="prompt">Entwickle aus diesem Video-Skript / Transkript 6 Instagram-Karussell-Konzepte.
+Für jedes: ein konkreter erster Slide (der sofort zum Swipen animiert), die Struktur der Folge-Slides, und warum genau dieses Format zu diesem Inhalt passt.
+Skript: <span class="ph">[Video-Text einfügen]</span></div>
+  <div class="twist">
+    <div class="t-label">TET-Twist</div>
+    <p>Genau dieses Karussell — und die, die wir täglich posten — bauen wir selbst, vollautomatisch, ohne Canva. Das ist der Unterschied zwischen „ich weiß, was funktioniert" und „es läuft".</p>
+  </div>
+</div></section>
+
+<section class="helper"><div class="wrap">
+  <div class="num">07</div>
+  <div class="kicker">Content in Minuten</div>
+  <h2>B-Roll, der <span class="ca">Speed-Hack</span></h2>
+  <p>B-Roll sind Videos, in denen du <strong>nicht</strong> in die Kamera sprichst — du filmst dich beim Arbeiten, Reisen, im Café. Darüber legst du eine Hook + Text oder ein Voice-Over. Der schnellste Weg zu Content, der performt, weil jeder ihn produzieren kann.</p>
+  <div class="block-label">So nutzt du ihn</div>
+  <ul>
+    <li><strong>Hook + Caption:</strong> im Video nur die Hook, die Tiefe in der Caption.</li>
+    <li><strong>Text-Overlay:</strong> die ganze Aussage steht im Video.</li>
+    <li><strong>Voice-Over:</strong> deine Stimme erzählt über die Bilder.</li>
+  </ul>
+  <div class="block-label">10 B-Roll-Ideen, die du heute filmst</div>
+  <ul>
+    <li>Laptop öffnen · Notizbuch aufschlagen · durch's Handy scrollen · Tastatur tippen</li>
+    <li>Kaffee neben den Laptop stellen · To-do-Liste abhaken · Kopfhörer für Deep Work</li>
+    <li>Am Whiteboard skizzieren · im Café fokussiert arbeiten · kurzer Blick + Lächeln in die Kamera</li>
+  </ul>
+  <div class="twist">
+    <div class="t-label">TET-Twist</div>
+    <p>Unsere B-Roll-Reels laufen als eigene tägliche Pipeline — gefilmtes Alltagsmaterial, automatisch gebrandet und mit Hook versehen. Speed schlägt Perfektion.</p>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <div class="kw">222</div>
+  <h2>Wissen ist nichts<br>ohne <span class="ca">Umsetzung.</span></h2>
+  <p>Du kennst jetzt die 7 Hebel. Im <strong>TET Circle</strong> setzen wir sie gemeinsam um — mit den fertigen Prompts, den Workflows über Claude und dem Business Breakfast alle 14 Tage. Kostenlos.</p>
+  <a class="btn" href="#">Kommentiere 222 &nbsp;→</a>
+</div></section>
+
+<footer><div class="wrap">The Escape Theory · @the_escapetheory · In 100 Schritten zu 100K</div></footer>
+
+</body>
+</html>
